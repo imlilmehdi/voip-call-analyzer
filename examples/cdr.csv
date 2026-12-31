@@ -1,0 +1,4 @@
+src,dst,disposition,billsec
+1001,1002,ANSWERED,120
+1002,1003,NO ANSWER,0
+1001,1004,BUSY,0

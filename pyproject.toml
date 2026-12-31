@@ -1,0 +1,10 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="voip-call-analyzer"
+version="1.0.0"
+description="Python analyzer for Asterisk logs and CDR CSV files: SIP failure codes, reasons, answer rate and call duration."
+requires-python=">=3.10"
+dependencies=[]
